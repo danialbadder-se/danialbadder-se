@@ -1,16 +1,21 @@
-## Hi there 👋
+# Muhammad Danial
 
-<!--
-**danialbadder-se/danialbadder-se** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Profile
+**GitHub Profile:** [Link](https://github.com/danialbadder-se)  
 
-Here are some ideas to get you started:
+**Education:** Software Engineering Graduate from Islamia University Bahawalpur.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Interests:** 
+- Project Management  
+- Quality Assurance
+
+**Work Experience:**  
+Intern at NTDC.
+
+**Contact Details:**  
+Email: danialbadder@gmail.com  
+LinkedIn: [muhammad-danial](https://linkedin.com/in/muhammad-danial-6a27342bb)
+
+**Professional Goals:**  
+- Skill development in software engineering.  
+- Aspiration to become a successful software professional.
